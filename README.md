@@ -47,7 +47,7 @@ Automated competitive pricing intelligence and dynamic price optimization for e-
 
 1. **Clone repository**
 ```bash
-git clone <repo-url>
+git clone https://github.com/umair801/eCommerce_pricing_system.git
 cd ecommerce_pricing_system
 ```
 
