@@ -1,0 +1,255 @@
+# ===================================
+# E-Commerce Dynamic Pricing System
+# .gitignore for GitHub Upload
+# ===================================
+
+# ============ CRITICAL SECRETS ============
+# NEVER commit these files
+.env
+.env.local
+.env.production
+.env.development
+*.env
+config.json
+secrets.json
+credentials.json
+
+# E-commerce platform credentials
+shopify_credentials.json
+woocommerce_credentials.json
+amazon_api_keys.json
+daraz_api_keys.json
+
+# API Keys and Tokens
+*_api_key*
+*_token*
+*_secret*
+*.pem
+*.key
+*.cert
+
+# ============ PYTHON ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# ============ LOGS & DATA ============
+# Log files
+logs/*.log
+logs/*.txt
+*.log
+*.log.*
+log_*.txt
+
+# Backup files
+backups/*.sql
+backups/*.db
+backups/*.json
+backups/*.csv
+
+# Reports (may contain sensitive pricing data)
+reports/*.pdf
+reports/*.xlsx
+reports/*.csv
+reports/*.html
+
+# ============ DATABASES ============
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# PostgreSQL
+*.pgsql
+*.dump
+
+# ============ SCRAPED DATA ============
+# Competitor data (sensitive business intelligence)
+scraped_data/
+competitor_prices/
+market_data/
+price_history/
+*.scraped.json
+*.scraped.csv
+
+# Temporary scraping files
+temp_scrape/
+scraper_cache/
+
+# ============ PRICING SENSITIVE DATA ============
+# Your store's pricing data
+pricing_data/
+pricing_history/
+cost_data/
+margin_calculations/
+pricing_strategies/
+
+# Customer/competitor data
+customer_data/
+competitor_analysis/
+
+# ============ AI & ML ============
+# Model files
+*.h5
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+models/
+checkpoints/
+
+# ============ IDE & EDITORS ============
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ============ OS GENERATED ============
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============ DEPLOYMENT ============
+# Docker
+docker-compose.override.yml
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# ============ TESTING & DEVELOPMENT ============
+# Test data
+test_data/
+sample_data/
+mock_data/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+.temp/
+
+# Cache
+.cache/
+cache/
+__cache__/
+
+# Node modules (if using any JS tools)
+node_modules/
+package-lock.json
+
+# ============ PROJECT SPECIFIC ============
+# Monitoring data
+monitoring/metrics/
+monitoring/alerts/*.json
+
+# Configuration overrides
+config/local_settings.py
+config/production_settings.py
+
+# ============ KEEP THESE FILES ============
+!README.md
+!requirements.txt
+!.gitignore
+!.env.example
+!LICENSE
+!Dockerfile
+!docker-compose.yml
+!setup.sh
+!docs/
+!*.md
+!config/settings.py
+!database/schema.sql
+
+# ===================================
+# END OF .gitignore
+# ===================================
